@@ -1,0 +1,5 @@
+[build]
+  # Install dependencies only if they are missing (e.g. builds run from a fresh
+  # working copy), then build with Vite.
+  command = "test -x node_modules/.bin/vite || npm ci --no-audit --no-fund && npm run build"
+  publish = "dist"
